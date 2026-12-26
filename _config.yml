@@ -12,7 +12,7 @@ site_theme               : "default" # The available themes options are "default
 title                    : "Rongkai Li"
 title_separator          : "-"
 name                     : &name "Rongkai Li"
-description              : &description "Rongkai Li - PhD candidate in Statistics at Loughborough University, working on federated learning for medical imaging"   # Update this with a general description of your site, this is the default if not overridden by a page
+description              : &description "Rongkai Li - PhD candidate in Mathematical Sciences at Loughborough University, working on federated learning for medical imaging"   # Update this with a general description of your site, this is the default if not overridden by a page
 url                      : https://rongk84.github.io # The base hostname & protocol for your site e.g. "https://[your GitHub username].github.io",
                                                            # or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
@@ -26,7 +26,7 @@ author:
   avatar           : "profile.png"
   name             : "Rongkai Li"
   pronouns         : # example: "she/her"  
-  bio              : "PhD Candidate in Statistics, Loughborough University · Data Scientist, VisionAlpha"
+  bio              : "PhD Candidate in Mathematical Sciences, Loughborough University · Data Scientist, VisionAlpha"
   location         : "Loughborough, UK"
   employer         : "Loughborough University"
   uri              : "https://sites.google.com/view/rongkaili/home"

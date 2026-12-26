@@ -11,7 +11,7 @@ redirect_from:
 
 Education
 ======
-* **PhD in Statistics**, Loughborough University, UK, 2024 – present
+* **PhD in Mathematical Sciences**, Loughborough University, UK, 2024 – present
   * Research area: statistically enhanced federated learning for medical imaging
   * Supervisors: Dr Peng Liu, Dr Lu Zhang, Professor Jacqui Shaw
 * **MSc Applied Actuarial Science (International Masters)**, University of Kent, UK, 2022 – 2024
@@ -47,6 +47,7 @@ Talks and posters
 Conferences and workshops
 ======
 * International Workshop on Advances in Neuroimaging: AI and Computational Methods, Canterbury, Jun 2026
+* Graduate Training Workshop for the Mathematical Sciences, Cambridge, Jan 2026
 * N-CODE Stakeholder-Led Study Group, Stratford-upon-Avon, Apr – May 2025
 * The UK Multi-Agent Systems (UK-MAS) Symposium 2025, London, Mar 2025
 * 2024 Annual Meeting of the Outstanding Young Scholars Society UK, London, Nov 2024
@@ -62,9 +63,15 @@ Honours and awards
 ======
 * UK Multi-Agent Systems Symposium 2025 Travel Award, The Alan Turing Institute, 2025
 * Google Cloud Research Credits (US$1,000), Google for Education, 2024
+* Finalist, LSE Actuarial Case Competition, London School of Economics and Political Science, 2024
 * Outstanding Graduate of Anhui Province (top 3% of the province's undergraduate graduates), 2019
 * Outstanding Graduate of Anhui University of Finance and Economics (top 10%), 2019
 * Merit Student, Anhui University of Finance and Economics (top 1%), 2016
+
+Professional service and memberships
+======
+* Referee, Special Issue on Explainable AI for Industrial Information Integration in Industrial IoT, *Internet of Things*, Mar 2025
+* Student Member, Institute and Faculty of Actuaries (IFoA)
 
 Skills
 ======

@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-I am a PhD candidate in Statistics in the School of Science at [Loughborough University](https://www.lboro.ac.uk/), supervised by [Dr Peng Liu](https://sites.google.com/view/dr-peng-liu-lboro-u/bio), [Dr Lu Zhang](https://www.lborolondon.ac.uk/staff/lu-zhang/) and [Professor Jacqui Shaw](https://le.ac.uk/people/jacqui-shaw). I also work part-time as a Data Scientist at VisionAlpha.
+I am a PhD candidate in Mathematical Sciences in the School of Science at [Loughborough University](https://www.lboro.ac.uk/), supervised by [Dr Peng Liu](https://sites.google.com/view/dr-peng-liu-lboro-u/bio), [Dr Lu Zhang](https://www.lborolondon.ac.uk/staff/lu-zhang/) and [Professor Jacqui Shaw](https://le.ac.uk/people/jacqui-shaw). I also work part-time as a Data Scientist at VisionAlpha.
 
 My PhD research develops statistically enhanced federated learning frameworks for medical imaging. Federated learning allows models to be trained across hospitals without sharing patient data, and my work explores how to keep these models robust to heterogeneous data while ensuring fairness and protecting privacy. Beyond this, I am interested in deep learning, functional data analysis, tail risk, survival analysis and empirical likelihood.
 
