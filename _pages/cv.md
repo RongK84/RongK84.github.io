@@ -30,7 +30,7 @@ Work experience
 
 Professional qualifications
 ======
-* Passed 11 professional exams of the Institute and Faculty of Actuaries (IFoA): CB1, CB2, CS1, CS2, CM1, CM2, CP1, CP2, CP3, SP7, SP8 (completed October 2024)
+* Exempted from 11 subjects of the Institute and Faculty of Actuaries (IFoA): CB1, CB2, CS1, CS2, CM1, CM2, CP1, CP2, CP3, SP7, SP8 (most recent exemption October 2024)
 
 Publications
 ======

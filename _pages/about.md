@@ -11,7 +11,7 @@ I am a PhD candidate in Statistics in the School of Science at [Loughborough Uni
 
 My PhD research develops statistically enhanced federated learning frameworks for medical imaging. Federated learning allows models to be trained across hospitals without sharing patient data, and my work explores how to keep these models robust to heterogeneous data while ensuring fairness and protecting privacy. Beyond this, I am interested in deep learning, functional data analysis, tail risk, survival analysis and empirical likelihood.
 
-Before starting my PhD, I spent two years as a data analyst at Liberty Mutual's China headquarters, where I built reporting systems and analytics from scratch using SQL and BI tools. I then completed an MSc in Applied Actuarial Science with Distinction at the University of Kent, and I have passed 11 professional exams of the Institute and Faculty of Actuaries (IFoA).
+Before starting my PhD, I spent two years as a data analyst at Liberty Mutual's China headquarters, where I built reporting systems and analytics from scratch using SQL and BI tools. I then completed an MSc in Applied Actuarial Science with Distinction at the University of Kent, and I have been exempted from 11 professional subjects of the Institute and Faculty of Actuaries (IFoA).
 
 Research interests
 ======
